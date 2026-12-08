@@ -2,18 +2,22 @@
 
 Neue Website für die S&R Bau GmbH, Meisterbetrieb in Frechen (Photovoltaik, Elektro, Gebäudeausbau, Innenausbau, Poolbau).
 
-**Version Niro** (dunkles Layout nach der Dribbble-Vorlage „Niro“). Die Version nach „Solvra“ liegt im Repo `sundr-bau-solvra`.
+Zwei Design-Versionen mit denselben Inhalten, Bildern und Seiten:
 
-Statische Seite ohne Build-Schritt. Seiten und Menü entsprechen der alten sundr-bau.de:
+- `niro/` – **Version Niro**: dunkles Layout in Anthrazit mit Markenblau (nach der Dribbble-Vorlage „Niro“), Schrift Plus Jakarta Sans.
+- `solvra/` – **Version Solvra**: helles Layout mit Markenblau und Sonnengelb (nach der Dribbble-Vorlage „Solvra“), Schrift Outfit.
+- `index.html` – Startseite zur Auswahl der Version. Im Footer jeder Version führt ein Link zur anderen.
+
+Statische Seite ohne Build-Schritt. Seiten und Menü entsprechen der alten sundr-bau.de (je Version):
 `index.html`, `referenzprojekte.html`, `photovoltaikanlagen.html`, `elektroinstallationen.html`, `innenausbau.html`, `innenausbau-vorher-nachher.html`, `gebaeudeausbau.html`, `gebaeudeausbau-vorher-nachher.html`, `poolbau.html`, `ueber-uns.html`, `kontakt.html`, `impressum.html`, `datenschutz.html`.
 
-Alle Seiten erzeugt `python tools/build.py`. Texte stehen in `tools/content.py`, das Layout in `tools/build.py`; die HTML-Dateien nicht direkt ändern.
+Alle Seiten beider Versionen erzeugt `python tools/build.py`. Texte stehen in `tools/content.py`, das Layout in `tools/build_niro.py` bzw. `tools/build_solvra.py`, die Styles in `assets/css/niro.css` bzw. `assets/css/solvra.css`. Bilder und Schriften in `assets/` nutzen beide Versionen gemeinsam. Die HTML-Dateien nicht direkt ändern.
 
 ## Inhalte
 
 - Texte, Logo, Kundenstimmen, Impressum, Datenschutz und alle Projektfotos stammen von der alten sundr-bau.de (Stand 08.12.2026).
 - Projektfotos: `assets/img/projekte/<bereich>/`, Doppelte entfernt, auf 1600 px verkleinert; Liste in `tools/photos.json`.
-- Schrift (Plus Jakarta Sans) und Bilder liegen lokal, keine Drittanbieter, keine Cookies.
+- Schriften und Bilder liegen lokal, keine Drittanbieter, keine Cookies.
 - Die Formulare öffnen das E-Mail-Programm (mailto an info@sundr-bau.de), es gibt keinen Server.
 
 ## KI-Bilder

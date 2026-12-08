@@ -2,6 +2,8 @@
 
 Neue Website für die S&R Bau GmbH, Meisterbetrieb in Frechen (Photovoltaik, Elektro, Gebäudeausbau, Innenausbau, Poolbau).
 
+**Version Niro** (dunkles Layout nach der Dribbble-Vorlage „Niro“). Die Version nach „Solvra“ liegt im Repo `sundr-bau-solvra`.
+
 Statische Seite ohne Build-Schritt. Seiten und Menü entsprechen der alten sundr-bau.de:
 `index.html`, `referenzprojekte.html`, `photovoltaikanlagen.html`, `elektroinstallationen.html`, `innenausbau.html`, `innenausbau-vorher-nachher.html`, `gebaeudeausbau.html`, `gebaeudeausbau-vorher-nachher.html`, `poolbau.html`, `ueber-uns.html`, `kontakt.html`, `impressum.html`, `datenschutz.html`.
 

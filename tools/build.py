@@ -1,4 +1,4 @@
-"""Builds every page of sundr-bau.de (design 2: dark charcoal, brand-blue accent).
+"""Builds every page of sundr-bau.de (version Niro: dark charcoal, brand-blue accent).
 
 Content lives in tools/content.py (taken from the old sundr-bau.de), project photos in tools/photos.json.
 Run from the repo root:  python tools/build.py
@@ -28,7 +28,6 @@ PROJ = {  # photo category -> (service slug, label)
     'gebaeudeausbau': ('gebaeudeausbau', 'Gebäudeausbau'),
     'poolbau': ('poolbau', 'Poolbau'),
 }
-TICKER = ['Photovoltaik', 'Elektroinstallationen', 'Gebäudeausbau', 'Innenausbau', 'Poolbau', 'Meisterbetrieb']
 
 
 def icon(name, cls='ic'):
@@ -163,10 +162,18 @@ def page(file, title, desc, active, body, hero_img=None, light=False):
 
 # ---------------------------------------------------------------- shared blocks
 
-def ticker(words=TICKER):
-    items = ''.join(f'<span>{w}</span>{icon("spark", "ic tick__ic")}' for w in words)
-    return f'<div class="tick" aria-hidden="true"><div class="tick__track">{items}{items}{items}</div></div>'
+TRADES = ['Elektrotechnik', 'Solar &amp; Photovoltaik', 'Wallbox &amp; E-Mobility', 'Zählerschränke', 'Beleuchtung',
+          'Poolbau', 'Trockenbau', 'Bodenlegen', 'Baugerüst-Verleih', 'Bau- &amp; Projektleitung']
 
+
+def trades():
+    tiles = ''.join(f'<li>{t}</li>' for t in TRADES)
+    return f'''<section class="sec sec--light sec--line">
+  <div class="wrap">
+    {head2('Zehn Gewerke,<br>ein Meisterbetrieb', 'Vom Zählerschrank bis zum Pool: Diese Arbeiten übernehmen wir in Frechen und Umgebung – mit eigenem Team und klaren Absprachen.')}
+    <ul class="trades">{tiles}</ul>
+  </div>
+</section>'''
 
 def head2(title, text, cls=''):
     return f'<div class="h2row {cls}"><h2>{title}</h2><p>{text}</p></div>'
@@ -276,31 +283,25 @@ def faq(image='pv'):
 
 def build_home():
     svc = ''.join(f'''<a class="svc" href="{s[0]}.html" data-reveal>{icon(s[4], 'ic svc__ic')}<h3>{s[1]}</h3><p>{s[2]}</p><span>Mehr erfahren {icon('arrow-up')}</span></a>''' for s in SERVICES)
-    svc += f'<a class="svc svc--more" href="referenzprojekte.html" data-reveal><h3>Alle Referenzprojekte</h3><p>Über 100 Fotos aus unseren Projekten – nach Leistung sortiert.</p><span>Zur Galerie {icon("arrow-up")}</span></a>'
     why = [('hand', 'Persönliche Beratung vor Ort', 'Wir kommen zu Ihnen und sehen uns Gebäude, Dach oder Grundstück an.'),
            ('layers', 'Planung &amp; Umsetzung aus einer Hand', 'Ein Ansprechpartner – vom Elektrobau bis zum Innenausbau.'),
            ('euro', 'Faire Preise &amp; transparente Angebote', 'Ein klares Angebot ohne versteckte Posten.'),
            ('clock', 'Saubere &amp; termingerechte Ausführung', 'Wir arbeiten sauber, zuverlässig und halten, was wir absprechen.')]
     why_html = ''.join(f'<li data-reveal>{icon(i, "ic why__ic")}<div><h3>{t}</h3><p>{d}</p></div></li>' for i, t, d in why)
-    strip = ''.join(f'<a href="{photo(c, i)[0]}" class="strip__item" data-lightbox>{pimg(c, i, a)}</a>' for c, i, a in [
-        ('photovoltaik', 4, 'Photovoltaikanlage auf einem Einfamilienhaus'), ('poolbau', 1, 'Neu gebauter Pool'),
-        ('innenausbau', 13, 'Neues Bad nach dem Innenausbau'), ('gebaeude-vn', 4, 'Fertig saniertes Haus'),
-        ('elektro', 1, 'Speicher und Wechselrichter'), ('gebaeudeausbau', 3, 'Outdoor-Küche')])
     body = f'''<section class="hero hero--home">
   {img(ai('hero'), 'Modernes Einfamilienhaus mit Photovoltaikanlage auf dem Dach und Pool im Garten', 'hero__bg', 2160, 1215, lazy=False)}
   <div class="wrap hero__in">
     <div>
       <p class="eyebrow">S&amp;R Bau GmbH · Meisterbetrieb in Frechen</p>
-      <h1>Modernes <span class="pill">{pimg('photovoltaik', 9, '')}</span> Bauen.<br>Zeitlose <span class="pill pill--2">{pimg('poolbau', 2, '')}</span> Qualität.</h1>
+      <h1>Modernes Bauen.<br>Zeitlose Qualität.</h1>
     </div>
     <div class="hero__side">
       <p>Photovoltaik, Elektroinstallationen, Gebäude- und Innenausbau und Poolbau – geplant und umgesetzt aus einer Hand.</p>
-      <div class="btns"><a class="btn btn--accent" href="kontakt.html#anfrage">Kontaktieren Sie uns</a><a class="btn btn--line" href="{PHONE_HREF}">{icon('phone')} {PHONE}</a></div>
+      <div class="btns"><a class="btn btn--line" href="#mehr">Mehr erfahren {icon('arrow')}</a><a class="btn btn--accent" href="kontakt.html#anfrage">Kontaktieren Sie uns</a></div>
     </div>
   </div>
 </section>
 {overlap('Perfektion in jedem Detail.<br>Wir sind S&amp;R Bau.', '<p>Als regionaler Meisterbetrieb mit Sitz in Frechen bieten wir unseren Kunden fachgerechte Beratung, präzise Planung und professionelle Umsetzung. Unser Ziel: effiziente, nachhaltige und maßgeschneiderte Lösungen für Privat- und Geschäftskunden.</p><p>Mit 20 Jahren Erfahrung im Bauwesen und einem Meistertitel im Elektrobereich sind wir weit mehr als ein gewöhnliches Bauunternehmen.</p>', f'<a class="link" href="ueber-uns.html">Mehr über uns {icon("arrow-up")}</a>')}
-{ticker()}
 <section class="sec sec--dark">
   <div class="wrap">
     {head2('Was wir für Sie<br>umsetzen', 'Wir schaffen Räume, die begeistern – mit fünf Gewerken aus einer Hand und einem Meistertitel im Elektrobereich.')}
@@ -321,27 +322,15 @@ def build_home():
     </div>
     <div class="why__media" data-reveal>
       {img(ai('meister'), 'Elektromeister auf einem Dach mit Solarmodulen', '', 1620, 2160)}
-      <div class="badge"><b data-count="20">20</b><span>Jahre Erfahrung<br>im Bauwesen</span></div>
-      <a class="why__mini" href="ueber-uns.html">{img(ai('beratung'), 'Beratung mit Bauplan')}<span>Planung &amp; Beratung</span></a>
+      <p>Mit 20 Jahren Erfahrung im Bauwesen und einem Meistertitel im Elektrobereich begleiten wir Ihr Projekt von der ersten Beratung bis zur Fertigstellung.</p>
+      <a class="link" href="ueber-uns.html">Mehr über uns {icon("arrow-up")}</a>
     </div>
-  </div>
-</section>
-<section class="stats">
-  <div class="wrap stats__in">
-    <div><b data-count="20">20</b><span>Jahre Erfahrung im Bauwesen</span></div>
-    <div><b data-count="5">5</b><span>Gewerke aus einer Hand</span></div>
-    <div><b data-count="2">2</b><span>Geschäftsführer, ein Ansprechpartner</span></div>
-    <div><b>HWK</b><span>Meisterbetrieb, Handwerkskammer zu Köln</span></div>
   </div>
 </section>
 {reviews()}
 {faq()}
-<section class="sec sec--light sec--tight">
-  <div class="wrap">
-    {head2('Ein Blick auf unsere Baustellen', 'Echte Fotos aus unseren Projekten in Frechen und Umgebung.')}
-    <div class="strip gal">{strip}</div>
-  </div>
-</section>'''
+{trades()}
+'''
     page('index.html', 'S&R Bau GmbH – Meisterbetrieb in Frechen | Photovoltaik, Elektro, Ausbau, Poolbau',
          'S&R Bau GmbH, Meisterbetrieb in Frechen: Photovoltaikanlagen, Elektroinstallationen, Gebäudeausbau, Innenausbau und Poolbau aus einer Hand.',
          'index.html', body, ai('hero'))
@@ -439,7 +428,7 @@ def build_about():
 <section class="sec sec--light">
   <div class="wrap why">
     <div>{head2('Warum wir?', 'Unser Ziel: effiziente, nachhaltige und maßgeschneiderte Lösungen für Privat- und Geschäftskunden.', 'h2row--stack')}<ul class="why__list why__list--plain">{why_html}</ul></div>
-    <div class="why__media" data-reveal>{img('assets/img/brand/visitenkarte.jpg', 'Visitenkarte der S&R Bau GmbH', '', 848, 672)}<div class="badge"><b data-count="20">20</b><span>Jahre Erfahrung<br>im Bauwesen</span></div></div>
+    <div class="why__media" data-reveal>{img('assets/img/brand/visitenkarte.jpg', 'Visitenkarte der S&R Bau GmbH', '', 848, 672)}<p>Regionaler Meisterbetrieb mit Sitz in Frechen – eingetragen bei der Handwerkskammer zu Köln.</p></div>
   </div>
 </section>
 <section class="sec sec--dark">

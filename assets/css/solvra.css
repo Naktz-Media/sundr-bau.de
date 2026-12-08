@@ -479,5 +479,8 @@ h1, h2, h3 { font-weight: 700; line-height: 1.15; letter-spacing: -.01em; text-w
   .tick__track { animation: none; }
 }
 .hero__badge b span, .stats b span { font-size: inherit; font-weight: inherit; display: inline; margin: 0; text-transform: none; letter-spacing: inherit; color: inherit; }
-.foot__credit { color: var(--sun); font-weight: 600; }
 .foot__bottom { align-items: center; }
+.foot__credit { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; color: #fff; text-decoration: none; font-weight: 500; }
+.foot__credit img { display: block; height: 22px; width: auto; transition: opacity .2s; }
+.foot__credit:hover img { opacity: .8; }
+@media (max-width: 560px) { .foot__bottom { align-items: flex-start; } }

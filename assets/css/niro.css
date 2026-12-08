@@ -407,5 +407,8 @@ h1, h2, h3 { font-weight: 600; letter-spacing: -.025em; line-height: 1.12; text-
   [data-reveal] { opacity: 1; transform: none; }
 }
 .ovl + .sec--flush { padding-top: clamp(60px, 7vw, 100px); }
-.foot__credit { color: #fff; font-weight: 600; }
 .foot__bottom { align-items: center; }
+.foot__credit { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; color: var(--mute-d); text-decoration: none; font-weight: 500; }
+.foot__credit img { display: block; height: 22px; width: auto; transition: opacity .2s; }
+.foot__credit:hover img { opacity: .8; }
+@media (max-width: 560px) { .foot__bottom { align-items: flex-start; } }

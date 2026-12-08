@@ -31,7 +31,7 @@
   ov?.addEventListener('click', (ev) => { if (ev.target === ov) openMenu(false); });
 
   // Reveal on scroll
-  const io = new IntersectionObserver((es) => es.forEach((en) => { if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); } }), { threshold: 0.12, rootMargin: '0px 0px -40px' });
+  const io = new IntersectionObserver((es) => es.forEach((en) => { if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); } }), { threshold: 0, rootMargin: '0px 0px -12% 0px' });
   $$('[data-reveal]').forEach((el) => (reduce ? el.classList.add('is-in') : io.observe(el)));
 
   // Count-up numbers

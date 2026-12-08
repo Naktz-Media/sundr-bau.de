@@ -143,7 +143,7 @@ def footer():
       <input id="cb" name="kontakt" type="text" placeholder="Ihre Telefonnummer oder E-Mail" required>
       <button class="btn btn--accent" type="submit">Rückruf anfordern {icon('arrow')}</button>
     </form>
-    <p class="foot__direct"><a href="{PHONE_HREF}">{PHONE}</a> · <a href="mailto:{MAIL}">{MAIL}</a></p>
+    <p class="foot__direct"><a href="{PHONE_HREF}">{PHONE}</a><span class="sep"> · </span><a href="mailto:{MAIL}">{MAIL}</a></p>
   </div>
   <div class="foot__bottom">
     <span>© 2026 <b>S&amp;R Bau GmbH</b> · Meisterbetrieb · {ADDRESS}</span>

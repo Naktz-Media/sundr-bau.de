@@ -5,13 +5,13 @@ Neue Website für die S&R Bau GmbH, Meisterbetrieb in Frechen (Photovoltaik, Ele
 Statische Seite ohne Build-Schritt. Seiten und Menü entsprechen der alten sundr-bau.de:
 `index.html`, `referenzprojekte.html`, `photovoltaikanlagen.html`, `elektroinstallationen.html`, `innenausbau.html`, `innenausbau-vorher-nachher.html`, `gebaeudeausbau.html`, `gebaeudeausbau-vorher-nachher.html`, `poolbau.html`, `ueber-uns.html`, `kontakt.html`, `impressum.html`, `datenschutz.html`.
 
-Alle Seiten erzeugt `python tools/build.py`; Texte und Seiten nur im Skript ändern, nicht in den HTML-Dateien.
+Alle Seiten erzeugt `python tools/build.py`. Texte stehen in `tools/content.py`, das Layout in `tools/build.py`; die HTML-Dateien nicht direkt ändern.
 
 ## Inhalte
 
 - Texte, Logo, Kundenstimmen, Impressum, Datenschutz und alle Projektfotos stammen von der alten sundr-bau.de (Stand 08.12.2026).
 - Projektfotos: `assets/img/projekte/<bereich>/`, Doppelte entfernt, auf 1600 px verkleinert; Liste in `tools/photos.json`.
-- Schrift (Inter Tight) und Bilder liegen lokal, keine Drittanbieter, keine Cookies.
+- Schrift (Plus Jakarta Sans) und Bilder liegen lokal, keine Drittanbieter, keine Cookies.
 - Die Formulare öffnen das E-Mail-Programm (mailto an info@sundr-bau.de), es gibt keinen Server.
 
 ## KI-Bilder

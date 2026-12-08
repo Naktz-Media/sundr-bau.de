@@ -2,3 +2,4 @@
 .env.*
 assets/img-src/
 node_modules/
+__pycache__/

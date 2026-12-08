@@ -48,6 +48,7 @@ p {{ margin: 4px 0 0; color: #a3aab6; }}
 .v img {{ display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; }}
 .v span {{ display: block; padding: 20px 22px 24px; color: #a3aab6; }}
 .v b {{ display: block; color: #fff; font-size: 20px; margin-bottom: 4px; }}
+.credit {{ margin-top: 34px; text-align: center; font-size: 14px; }}
 @media (max-width: 700px) {{ .grid {{ grid-template-columns: 1fr; }} }}
 </style>
 </head>
@@ -55,6 +56,7 @@ p {{ margin: 4px 0 0; color: #a3aab6; }}
 <main>
   <header><img src="assets/img/brand/mark.png" alt="" width="240" height="168"><div><h1>S&amp;R Bau GmbH – Website-Entwürfe</h1><p>Zwei Designs mit denselben Inhalten. Wählen Sie eine Version.</p></div></header>
   <div class="grid">{cards}</div>
+  <p class="credit">Designed by Naktz</p>
 </main>
 </body>
 </html>

@@ -131,6 +131,7 @@ def footer():
   </div>
   <div class="wrap foot__bottom">
     <span>© 2026 S&amp;R Bau GmbH · Meisterbetrieb, Handwerkskammer zu Köln</span>
+    <span class="foot__credit">Designed by Naktz</span>
     <span><a href="../niro/index.html">Version Niro</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></span>
   </div>
 </footer>'''

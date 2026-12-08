@@ -115,7 +115,7 @@ def footer():
     </div>
     <div class="foot__bottom">
       <span>© 2026 S&amp;R Bau GmbH · Handwerkskammer zu Köln</span>
-      <span>Perfektion in jedem Detail.</span>
+      <span class="foot__credit">Designed by Naktz</span>
       <span><a href="../solvra/index.html">Version Solvra</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></span>
     </div>
   </div>

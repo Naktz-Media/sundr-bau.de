@@ -203,7 +203,7 @@ h1, h2, h3 { font-weight: 600; letter-spacing: -.025em; line-height: 1.12; text-
 
 /* trades */
 .trades { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
-.trades li { display: grid; place-items: center; text-align: center; min-height: 120px; padding: 18px; border-radius: 10px; background: var(--paper-2); color: #6b7280; font-size: 17px; font-weight: 600; letter-spacing: -.01em; box-shadow: 0 14px 30px -24px rgba(17, 19, 24, .45); transition: color .3s, background .3s; }
+.trades li { display: grid; place-items: center; text-align: center; min-height: 120px; padding: 18px; border-radius: 10px; background: var(--paper-2); color: #565d6b; font-size: 17px; font-weight: 600; letter-spacing: -.01em; box-shadow: 0 14px 30px -24px rgba(17, 19, 24, .45); transition: color .3s, background .3s; }
 .trades li:hover { background: #e9f6ff; color: var(--accent-ink); }
 
 /* faq */

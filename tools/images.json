@@ -1,0 +1,68 @@
+{
+  "baseModel": "seedream-5-5",
+  "mode": "2k",
+  "outDir": "assets/img-src",
+  "style": "Photorealistic editorial architecture photography for a German construction company, warm natural late-afternoon light, true-to-life colours, calm premium mood, crisp detail, full-frame camera, no text, no letters, no logos, no watermark, no visible faces",
+  "images": [
+    {
+      "name": "hero",
+      "width": 2160,
+      "height": 1215,
+      "prompt": "Modern white two-storey family house in a quiet suburb near Cologne, Germany, dark anthracite pitched roof fully covered with sleek black solar panels, large glass sliding doors, a rectangular swimming pool with turquoise water and light stone edging in the garden, manicured lawn, a wooden terrace with lounge chairs, golden hour sun from the left, wide view, calm open sky in the upper third"
+    },
+    {
+      "name": "pv",
+      "width": 2160,
+      "height": 1350,
+      "prompt": "Close view across a pitched roof covered in rows of black monocrystalline solar panels on a German residential house, an installer in a hard hat and work clothes seen from behind fixing a panel rail, soft evening sky, shallow depth of field"
+    },
+    {
+      "name": "elektro",
+      "width": 2160,
+      "height": 1350,
+      "prompt": "Electrician master in neat work clothes seen from behind and side, working on a new modern domestic distribution board with neatly labelled circuit breakers and tidy blue and grey cables, testing with a voltage tester, clean white utility room, soft daylight"
+    },
+    {
+      "name": "innen",
+      "width": 2160,
+      "height": 1350,
+      "prompt": "Bright newly renovated open-plan living room in a German house, fresh smooth white drywall, recessed LED ceiling spots, light oak floor, large window, a tidy aluminium step ladder and a covered bucket in the corner, minimal furniture, calm and clean"
+    },
+    {
+      "name": "gebaeude",
+      "width": 2160,
+      "height": 1350,
+      "prompt": "New-build extension of a German family house under construction, fresh sand-lime brick walls, scaffolding, a small yellow mini excavator on the plot, neat building site, blue sky with soft clouds, wide view"
+    },
+    {
+      "name": "pool",
+      "width": 2160,
+      "height": 1350,
+      "prompt": "Newly built modern rectangular in-ground swimming pool in a German garden, light grey stone tiles, wide shallow entry steps, crystal clear turquoise water, artificial lawn edge, white garden wall, evening sun reflection on the water"
+    },
+    {
+      "name": "team",
+      "width": 2160,
+      "height": 1215,
+      "prompt": "Two craftsmen in dark work jackets seen from behind discussing building plans spread on a workbench at a bright modern renovation site, white walls, large window light, a laptop and a folding rule on the table, cinematic wide composition"
+    },
+    {
+      "name": "meister",
+      "width": 1440,
+      "height": 1920,
+      "prompt": "Portrait-format photo of an electrician master in a navy work jacket, seen from the side with face turned away, standing on a sunny roof next to black solar panels holding a tablet, warm golden light, bokeh suburb behind"
+    },
+    {
+      "name": "wallbox",
+      "width": 1600,
+      "height": 1600,
+      "prompt": "Modern wall-mounted electric car charging wallbox on a white house wall next to a garage, charging cable plugged into a dark electric car, evening light, clean minimal composition"
+    },
+    {
+      "name": "beratung",
+      "width": 1600,
+      "height": 1600,
+      "prompt": "Close-up of hands at a wooden table with a printed floor plan, a pen, colour samples and a tablet showing a solar roof layout, soft window light, consultation at home"
+    }
+  ]
+}

@@ -1,0 +1,592 @@
+{
+ "photovoltaik": [
+  {
+   "file": "photovoltaik/01.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "0cce6244-525b-4316-a91f-4fa753d33b9d-2.jpg"
+  },
+  {
+   "file": "photovoltaik/02.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "a6695d9c-de16-4ba7-bf1c-caef0698bfca.jpg"
+  },
+  {
+   "file": "photovoltaik/03.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "1ed7f0d1-bea2-48fc-af5e-6d975687db73-2.jpg"
+  },
+  {
+   "file": "photovoltaik/04.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "2ea1f578-ed1f-473d-ab7a-2b43a0791246-2.jpg"
+  },
+  {
+   "file": "photovoltaik/05.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "04a35cd9-a6fe-4fef-ba7c-cc79962220fd-2.jpg"
+  },
+  {
+   "file": "photovoltaik/06.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "4c333c00-b219-4fb6-8c48-215aa17ebbbd-2.jpg"
+  },
+  {
+   "file": "photovoltaik/07.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "7f2ec1e3-0f86-4178-977b-3e2e85b3c77d-2.jpg"
+  },
+  {
+   "file": "photovoltaik/08.jpg",
+   "w": 1535,
+   "h": 1105,
+   "orig": "e1314431-3bba-4cfe-835f-debfe8faf9bc-e1761389378133.jpg"
+  },
+  {
+   "file": "photovoltaik/09.jpg",
+   "w": 1199,
+   "h": 1600,
+   "orig": "e1314431-3bba-4cfe-835f-debfe8faf9bc.jpg"
+  },
+  {
+   "file": "photovoltaik/10.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "66c50200-c10b-4dc8-b9e9-9f806d366874-2.jpg"
+  },
+  {
+   "file": "photovoltaik/11.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "c35fc11a-820b-4c3b-827a-412f5ce4276e-2.jpg"
+  },
+  {
+   "file": "photovoltaik/12.jpg",
+   "w": 900,
+   "h": 1600,
+   "orig": "8e98d4bc-c614-4c7b-a318-3e96f3e49479-2.jpg"
+  },
+  {
+   "file": "photovoltaik/13.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "66ce8edd-d0dd-43f7-b144-460db89a38ce.jpg"
+  },
+  {
+   "file": "photovoltaik/14.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "poprawione_photo.jpg"
+  },
+  {
+   "file": "photovoltaik/15.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "poprawione_photo2.jpg"
+  }
+ ],
+ "elektro": [
+  {
+   "file": "elektro/01.jpg",
+   "w": 900,
+   "h": 1600,
+   "orig": "8e98d4bc-c614-4c7b-a318-3e96f3e49479-2.jpg"
+  },
+  {
+   "file": "elektro/02.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "a314da58-e831-45eb-a0de-4333f28bedcd-2.jpg"
+  },
+  {
+   "file": "elektro/03.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "9b4f2cab-8136-4d49-a75d-eb295515ee63-2.jpg"
+  },
+  {
+   "file": "elektro/04.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "afb17729-9c65-4d06-99f9-1e464958e4f1-2.jpg"
+  },
+  {
+   "file": "elektro/05.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "a6695d9c-de16-4ba7-bf1c-caef0698bfca-2.jpg"
+  },
+  {
+   "file": "elektro/06.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "IMG_6461.jpg"
+  },
+  {
+   "file": "elektro/07.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "IMG_6661.jpg"
+  },
+  {
+   "file": "elektro/08.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "8.jpg"
+  },
+  {
+   "file": "elektro/09.jpg",
+   "w": 1600,
+   "h": 900,
+   "orig": "0EB3245D-2A57-48F5-93DD-FF7B9536853B.jpg"
+  },
+  {
+   "file": "elektro/10.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "1542cf22-7c30-481c-bccf-5a1b3af61c55.jpg"
+  },
+  {
+   "file": "elektro/11.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "11.jpg"
+  },
+  {
+   "file": "elektro/12.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "12.jpg"
+  },
+  {
+   "file": "elektro/13.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "13.jpg"
+  },
+  {
+   "file": "elektro/14.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "14.jpg"
+  },
+  {
+   "file": "elektro/15.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "15.jpg"
+  },
+  {
+   "file": "elektro/16.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "16.jpg"
+  },
+  {
+   "file": "elektro/17.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "17.jpg"
+  },
+  {
+   "file": "elektro/18.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "18.jpg"
+  },
+  {
+   "file": "elektro/19.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "19.jpg"
+  },
+  {
+   "file": "elektro/20.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "20.jpg"
+  },
+  {
+   "file": "elektro/21.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "21.jpg"
+  },
+  {
+   "file": "elektro/22.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "22.jpg"
+  },
+  {
+   "file": "elektro/23.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "23.jpg"
+  },
+  {
+   "file": "elektro/24.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "25.jpg"
+  }
+ ],
+ "innenausbau": [
+  {
+   "file": "innenausbau/01.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "0a1f24ff-c480-4413-8adb-842cb71821b8-2.jpg"
+  },
+  {
+   "file": "innenausbau/02.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "4b577d7a-3414-4bbd-99d4-fb8912baa905-2.jpg"
+  },
+  {
+   "file": "innenausbau/03.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "31aa51a7-6a54-452f-a17d-d0714f200ceb-2.jpg"
+  },
+  {
+   "file": "innenausbau/04.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "44c58cfa-a75c-49f4-a899-3f992e820108-3.jpg"
+  },
+  {
+   "file": "innenausbau/05.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "00270b85-96e2-41ee-becf-6e6475c25325-2.jpg"
+  },
+  {
+   "file": "innenausbau/06.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "501fb1e0-20c5-471d-a1d3-3f301d6c8114-2.jpg"
+  },
+  {
+   "file": "innenausbau/07.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "5836e567-663f-467e-b04a-f20b07aa6612-2.jpg"
+  },
+  {
+   "file": "innenausbau/08.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "b3655de3-b9df-4831-a897-951f7cd65f6c-3.jpg"
+  },
+  {
+   "file": "innenausbau/09.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "c80fef3c-53ee-4f8e-bc4d-c0b3d009159b-2.jpg"
+  },
+  {
+   "file": "innenausbau/10.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "2a5341b2-2a43-4fdf-8739-83c86abf20d6-2.jpg"
+  },
+  {
+   "file": "innenausbau/11.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "14d904cb-b19d-461f-af67-cba64f03c00e-2.jpg"
+  },
+  {
+   "file": "innenausbau/12.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "83da268a-84b4-45c8-b3c7-737a51b7ef0e-2.jpg"
+  },
+  {
+   "file": "innenausbau/13.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "999fbb6d-e65f-41e7-9468-4bee7e37c446-2.jpg"
+  },
+  {
+   "file": "innenausbau/14.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "bf45f85b-d961-4333-89aa-b2741c39cf07-2.jpg"
+  },
+  {
+   "file": "innenausbau/15.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "ae06b3a7-6e68-4d6e-afc6-5005f5674826-2.jpg"
+  },
+  {
+   "file": "innenausbau/16.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "c01e0f60-f4d8-46c3-935a-b1e7f4c8a419-2.jpg"
+  },
+  {
+   "file": "innenausbau/17.jpg",
+   "w": 900,
+   "h": 1600,
+   "orig": "c59d284f-1ad3-4c45-b287-790b278d3afb-2.jpg"
+  },
+  {
+   "file": "innenausbau/18.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "c9877a47-5c65-44d0-800e-7884e52fa11a.jpg"
+  },
+  {
+   "file": "innenausbau/19.jpg",
+   "w": 1600,
+   "h": 900,
+   "orig": "ec2e675f-4bf8-4ba1-8892-b55447bba880.jpg"
+  }
+ ],
+ "gebaeudeausbau": [
+  {
+   "file": "gebaeudeausbau/01.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "2a54b8b7-0970-4031-b4c8-3c3df3b5678b-2.jpg"
+  },
+  {
+   "file": "gebaeudeausbau/02.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "2ef2acd4-4287-4a41-b0df-aad61d351393-2.jpg"
+  },
+  {
+   "file": "gebaeudeausbau/03.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "2f12a0c3-701b-4a92-b09c-e30d4edeb12f-2.jpg"
+  },
+  {
+   "file": "gebaeudeausbau/04.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "5b0ddc44-c9d8-4fd0-bb25-a16775eb14af-3.jpg"
+  },
+  {
+   "file": "gebaeudeausbau/05.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "07e95c35-1f4d-42a8-9b23-e94f4188ba6d-2.jpg"
+  },
+  {
+   "file": "gebaeudeausbau/06.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "7f9e64e5-fc05-45a4-81c5-a1fa4a2b6046-3.jpg"
+  },
+  {
+   "file": "gebaeudeausbau/07.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "247d35e7-716b-4c1b-96ab-e94998d59d30-2.jpg"
+  },
+  {
+   "file": "gebaeudeausbau/08.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "488f3f1d-4705-4038-afa4-5b550a6dc939-3.jpg"
+  },
+  {
+   "file": "gebaeudeausbau/09.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "10467cae-e0fd-4ac7-8597-2e9050c7e824-2.jpg"
+  },
+  {
+   "file": "gebaeudeausbau/10.jpg",
+   "w": 1280,
+   "h": 960,
+   "orig": "24599f48-05d8-4d71-871d-ce64e135e975-2.jpg"
+  },
+  {
+   "file": "gebaeudeausbau/11.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "a4d2d7c7-01f6-4612-8bba-a7a437aec8e4-2.jpg"
+  },
+  {
+   "file": "gebaeudeausbau/12.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "ac86cec6-4015-4db5-99d1-4663c47c62ba-2.jpg"
+  },
+  {
+   "file": "gebaeudeausbau/13.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "c4e1ec98-1da5-43e3-b0d9-0c994afb8ef4-2.jpg"
+  },
+  {
+   "file": "gebaeudeausbau/14.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "c5be1dcd-bfbf-4761-9813-646265b527bd-2.jpg"
+  },
+  {
+   "file": "gebaeudeausbau/15.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "cfafa510-3adb-4de6-8306-9d4f5cda6adb-2.jpg"
+  },
+  {
+   "file": "gebaeudeausbau/16.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "ef51d537-bdea-424b-8524-c7decbde8eee-2.jpg"
+  }
+ ],
+ "poolbau": [
+  {
+   "file": "poolbau/01.jpg",
+   "w": 921,
+   "h": 670,
+   "orig": "2.png"
+  },
+  {
+   "file": "poolbau/02.jpg",
+   "w": 921,
+   "h": 673,
+   "orig": "1.png"
+  },
+  {
+   "file": "poolbau/03.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "66e1f464-adea-41d1-bc7e-2b62386d8068-2.jpg"
+  },
+  {
+   "file": "poolbau/04.jpg",
+   "w": 1600,
+   "h": 1217,
+   "orig": "3.png"
+  }
+ ],
+ "innen-vn": [
+  {
+   "file": "innen-vn/01.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "473ab646-b820-4b2b-830d-f871e3df7cca-scaled.jpg"
+  },
+  {
+   "file": "innen-vn/02.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "532f888f-d5a9-4799-b98d-c534e2dc8e1c-scaled.jpg"
+  },
+  {
+   "file": "innen-vn/03.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "b6951ec4-b9c5-4cbd-91c7-4336868be65a-scaled.jpg"
+  },
+  {
+   "file": "innen-vn/04.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "4f9d5ca9-9f97-4cbe-8d1e-ca16139886c5-scaled.webp"
+  },
+  {
+   "file": "innen-vn/05.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "1fbf2966-3255-4ed9-8086-1ad4b7711ddd-2-scaled.jpg"
+  },
+  {
+   "file": "innen-vn/06.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "d6a97b31-69c4-43c8-ba2d-a6fadbf5b147-3-scaled.jpg"
+  },
+  {
+   "file": "innen-vn/07.jpg",
+   "w": 900,
+   "h": 1600,
+   "orig": "145aed23-233c-4355-ada8-c337021af267-scaled.jpg"
+  },
+  {
+   "file": "innen-vn/08.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "26d934e3-f4b2-4b59-ba2a-2f5df868ac24-scaled.webp"
+  }
+ ],
+ "gebaeude-vn": [
+  {
+   "file": "gebaeude-vn/01.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "71936227-c916-43bd-9e98-4e82cf29b59e-2-scaled.jpg"
+  },
+  {
+   "file": "gebaeude-vn/02.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "7a0b0591-3071-4c34-92d8-b15f5da718e1-2-scaled.jpg"
+  },
+  {
+   "file": "gebaeude-vn/03.jpg",
+   "w": 1600,
+   "h": 900,
+   "orig": "ae2cda6d-99a4-4e3b-bd35-1041f279a21a-scaled.jpg"
+  },
+  {
+   "file": "gebaeude-vn/04.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "5b0ddc44-c9d8-4fd0-bb25-a16775eb14af-4-scaled.jpg"
+  },
+  {
+   "file": "gebaeude-vn/05.jpg",
+   "w": 1280,
+   "h": 960,
+   "orig": "24599f48-05d8-4d71-871d-ce64e135e975-2.jpg"
+  },
+  {
+   "file": "gebaeude-vn/06.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "c4e1ec98-1da5-43e3-b0d9-0c994afb8ef4-2-scaled.jpg"
+  },
+  {
+   "file": "gebaeude-vn/07.jpg",
+   "w": 1600,
+   "h": 1200,
+   "orig": "cfafa510-3adb-4de6-8306-9d4f5cda6adb-2-scaled.jpg"
+  },
+  {
+   "file": "gebaeude-vn/08.jpg",
+   "w": 1200,
+   "h": 1600,
+   "orig": "488f3f1d-4705-4038-afa4-5b550a6dc939-3.jpg"
+  },
+  {
+   "file": "gebaeude-vn/09.jpg",
+   "w": 1199,
+   "h": 1600,
+   "orig": "e1314431-3bba-4cfe-835f-debfe8faf9bc.jpg"
+  },
+  {
+   "file": "gebaeude-vn/10.jpg",
+   "w": 1535,
+   "h": 1105,
+   "orig": "e1314431-3bba-4cfe-835f-debfe8faf9bc-e1761389378133.jpg"
+  }
+ ]
+}

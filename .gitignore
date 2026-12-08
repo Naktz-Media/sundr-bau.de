@@ -1,0 +1,4 @@
+.env
+.env.*
+assets/img-src/
+node_modules/
